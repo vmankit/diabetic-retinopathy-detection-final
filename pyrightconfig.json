@@ -1,0 +1,33 @@
+{
+  "include": [
+    "*.py",
+    "data",
+    "model",
+    "preprocessing",
+    "training",
+    "utils"
+  ],
+  "exclude": [
+    ".venv",
+    "__pycache__",
+    "**/__pycache__",
+    "dataset",
+    "model_artifacts",
+    "logs",
+    "static",
+    ".git"
+  ],
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.13",
+  "typeCheckingMode": "off",
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false,
+  "reportGeneralTypeIssues": false,
+  "reportOptionalMemberAccess": false,
+  "reportOptionalSubscript": false,
+  "reportPrivateImportUsage": false,
+  "reportUnusedImport": false,
+  "reportUnusedVariable": false,
+  "reportUnnecessaryTypeIgnoreComment": false
+}
