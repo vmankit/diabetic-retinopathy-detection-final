@@ -39,5 +39,14 @@ __pycache__/
 data/
 datasets/
 *.csv
+
+# Large binary files (images) — keep only in dataset/
 *.jpg
 *.png
+
+# Training output logs (generated)
+training_output.txt
+training_status.txt
+
+# Virtual env
+.venv/
